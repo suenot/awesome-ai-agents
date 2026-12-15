@@ -51,6 +51,8 @@ These tools enhance agent systems with specific capabilities like browser intera
   Local CLI and MCP server that lets agents pay through x402 within a spending policy set by the owner; direct transfers need approval in the terminal. macOS on Apple Silicon.
 - **[Browser Use](https://github.com/anthropics/browser-use)**  
   Enables agents to interact with browsers programmatically. Useful for web-based multi-agent tasks with tool support.
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**  
+  Open 15-language clinical & nutrition knowledge pack featuring 5 installable `SKILL.md` agent skills, 41 free browser-private clinical calculators, and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`).
 - **[OpenManus](https://github.com/manus-ai/openmanus)**  
   An open-source agent framework for computer operation. Supports tools directly in code, reducing latency compared to MCP.
 
