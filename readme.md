@@ -28,18 +28,16 @@ Welcome to **Awesome AI Agents** — a curated list of frameworks, libraries, an
 
 These libraries help you build custom AI agent systems with multi-agent capabilities and tool support:
 
-- **[Agno](https://github.com/kyegomez/Agno)**  
+- **[Agno](https://github.com/agno-agi/agno)**  
   A Python framework for creating complex agentic workflows. Supports multi-agent collaboration, MCP integration, and tools like web search or APIs. Ideal for simplicity and scalability.
 - **[PydanticAI](https://github.com/pydantic/pydantic-ai)**  
   A framework for building reliable AI agents with structured outputs using Pydantic. Offers MCP support and modular design for multi-agent systems.
 - **[SmolAgents](https://github.com/huggingface/smolagents)**  
   A lightweight, modular framework for fast AI workflows. Supports multiple AI providers, tools, and multi-agent setups with built-in telemetry.
-- **[Open Interpreter](https://github.com/KillianLucas/open-interpreter)**  
+- **[Open Interpreter](https://github.com/openinterpreter/openinterpreter)**  
   Turns natural language commands into executable code. Supports tool integration and can be extended for multi-agent scenarios.
 - **[LaVague](https://github.com/lavague-ai/LaVague)**  
   A framework for creating web agents that perform actions using LLMs. Supports tool use and multi-agent orchestration.
-- **[AgentGPT](https://github.com/reworkd/AgentGPT)**  
-  An open-source platform for autonomous agents. Can be customized for multi-agent systems and tool integration.
 
 ---
 
@@ -49,9 +47,9 @@ These tools enhance agent systems with specific capabilities like browser intera
 
 - **[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)**  
   Local CLI and MCP server that lets agents pay through x402 within a spending policy set by the owner; direct transfers need approval in the terminal. macOS on Apple Silicon.
-- **[Browser Use](https://github.com/anthropics/browser-use)**  
+- **[Browser Use](https://github.com/browser-use/browser-use)**  
   Enables agents to interact with browsers programmatically. Useful for web-based multi-agent tasks with tool support.
-- **[OpenManus](https://github.com/manus-ai/openmanus)**  
+- **[OpenManus](https://github.com/FoundationAgents/OpenManus)**  
   An open-source agent framework for computer operation. Supports tools directly in code, reducing latency compared to MCP.
 
 ---
